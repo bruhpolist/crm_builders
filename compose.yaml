@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: crm_demo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: crm_builders
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - crm_builders_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U crm_demo -d crm_builders"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  crm_builders_data:
