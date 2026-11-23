@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T12:46:04.206496+00:00",
+  "title": "Design System: CRM Builders",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface"
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised"
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule"
+      },
+      "control": {
+        "role": "neutral",
+        "displayName": "Control"
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted"
+      },
+      "subtle": {
+        "role": "neutral",
+        "displayName": "Subtle"
+      },
+      "data": {
+        "role": "primary",
+        "displayName": "Data"
+      },
+      "comparison": {
+        "role": "neutral",
+        "displayName": "Comparison"
+      },
+      "negative": {
+        "role": "semantic",
+        "displayName": "Negative"
+      },
+      "positive": {
+        "role": "semantic",
+        "displayName": "Positive"
+      },
+      "focus": {
+        "role": "semantic",
+        "displayName": "Focus"
+      }
+    },
+    "typographyMeta": {
+      "metric": {
+        "displayName": "KPI magnitude",
+        "purpose": "Primary dashboard numbers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 12px 40px #0002",
+        "purpose": "Native modal dialog only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-transition",
+        "value": "background 140ms,color 140ms",
+        "purpose": "Button state changes; disabled for reduced motion."
+      },
+      {
+        "name": "button-press",
+        "value": "scale(.98)",
+        "purpose": "Enabled button press; disabled for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1700px"
+      },
+      {
+        "name": "compact",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Risk investigation or dialog confirmation.",
+      "html": "<button class=\"ds-btn ds-primary\">Разобрать отклонение</button>",
+      "css": ".ds-btn{font:13px \"Geist Variable\",Arial,sans-serif;border:1px solid var(--control);border-radius:6px;background:var(--surface);color:var(--text);min-height:36px;padding:7px 12px;display:inline-flex;gap:7px;align-items:center;justify-content:center;cursor:pointer;transition:background 140ms,color 140ms}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:3px}.ds-btn:active:not(:disabled){transform:scale(.98)}.ds-btn:disabled{opacity:.52;cursor:not-allowed}@media(hover:hover){.ds-btn:hover{background:var(--raised)}}@media(prefers-reduced-motion:reduce){.ds-btn{transition:none}.ds-btn:active{transform:none}}.ds-primary{background:var(--text);color:var(--surface);border-color:var(--text)}@media(hover:hover){.ds-primary:hover{background:#303943}}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Toolbar action.",
+      "html": "<button class=\"ds-btn\">Экспорт CSV</button>",
+      "css": ".ds-btn{font:13px \"Geist Variable\",Arial,sans-serif;border:1px solid var(--control);border-radius:6px;background:var(--surface);color:var(--text);min-height:36px;padding:7px 12px;display:inline-flex;gap:7px;align-items:center;justify-content:center;cursor:pointer;transition:background 140ms,color 140ms}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:3px}.ds-btn:active:not(:disabled){transform:scale(.98)}.ds-btn:disabled{opacity:.52;cursor:not-allowed}@media(hover:hover){.ds-btn:hover{background:var(--raised)}}@media(prefers-reduced-motion:reduce){.ds-btn{transition:none}.ds-btn:active{transform:none}}"
+    },
+    {
+      "name": "Report Search",
+      "kind": "input",
+      "description": "Search report articles.",
+      "html": "<div class=\"ds-search\"><input aria-label=\"Поиск статьи\" placeholder=\"Найти статью\"></div>",
+      "css": ".ds-search{display:flex;border:1px solid var(--control);border-radius:5px;background:#f8f9fa;padding:0 10px;height:36px;width:245px;align-items:center}.ds-search input{font:12px \"Geist Variable\",Arial,sans-serif;border:0;background:none;width:100%;min-width:0;outline:none;color:var(--text)}.ds-search input::placeholder{color:var(--muted)}.ds-search:focus-within{outline:2px solid var(--focus);outline-offset:2px}"
+    },
+    {
+      "name": "Navigation Row",
+      "kind": "nav",
+      "description": "Selected labeled destination.",
+      "html": "<button class=\"ds-nav\">Рабочий стол</button>",
+      "css": ".ds-nav{font:500 13px \"Geist Variable\",Arial,sans-serif;width:100%;min-height:36px;text-align:left;padding:7px 12px;border:0;border-radius:6px;background:#e3e7ec;color:var(--text);cursor:pointer}.ds-nav:focus-visible{outline:2px solid var(--focus);outline-offset:3px}.ds-nav:active{transform:scale(.98)}@media(hover:hover){.ds-nav:hover{background:#e3e7ec}}@media(prefers-reduced-motion:reduce){.ds-nav:active{transform:none}}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat financial widget surface.",
+      "html": "<section class=\"ds-panel\"><h2>Структура расходов</h2><p>За выбранный период</p></section>",
+      "css": ".ds-panel{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:20px;font:14px/1.5 \"Geist Variable\",Arial,sans-serif}.ds-panel h2{font-size:16px;line-height:1.3;font-weight:500;margin:0}.ds-panel p{font-size:12px;color:var(--muted);margin:4px 0 0}"
+    },
+    {
+      "name": "Cost-to-Budget Ratio",
+      "kind": "custom",
+      "description": "Overrun retains its numerical ratio beyond the track limit.",
+      "html": "<div class=\"ds-ratio\"><span>112,4 %</span><small>Перерасход</small></div><div class=\"ds-track\"><span></span></div>",
+      "css": ".ds-ratio{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:13px/1.5 \"Geist Variable\",Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--negative)}.ds-ratio small{font-size:9px;color:var(--muted)}.ds-track{min-width:130px;height:3px;background:var(--rule);overflow:hidden;border-radius:2px;margin:7px 0 4px}.ds-track span{display:block;width:100%;height:100%;border-radius:2px;background:var(--negative)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Achromatic Ledger",
+    "overview": "An achromatic ledger for a director comparing construction project profit with budget. Cool gray canvas, flat white panels and ink controls keep the working surface quiet; blue identifies actual chart data, while gray dashed lines identify plan.\n\nThe shipped system prioritizes numerical comparison and document drilldown. This is a scan of the implemented dashboard and P&L, not a claim that a full concept workshop, seed, quality bar or decision comparison was completed.",
+    "keyCharacteristics": [
+      "Flat bordered panels on a cool gray canvas.",
+      "Tabular figures and explicit fact/plan hierarchy.",
+      "Labeled navigation, filters and honest source states."
+    ],
+    "rules": [
+      {
+        "name": "The Series Identity Rule",
+        "body": "Keep actual blue and plan gray dashed; accompany both with text labels.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ledger Figures Rule",
+        "body": "Use tabular figures for tables, KPIs and report summaries.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Use borders and tonal fills for ordinary panels; reserve the implemented shadow for modal dialogs.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep fact above plan within each period cell.",
+      "Do preserve the sticky article column and horizontal financial-table scrolling.",
+      "Do label synthetic data and disconnected external systems explicitly.",
+      "Do preserve visible keyboard focus and reduced-motion behavior."
+    ],
+    "donts": [
+      "Don't use chart blue as a general decorative fill.",
+      "Don't imply live integration or verified company accounting rules from the synthetic dataset.",
+      "Don't remove the numerical cost-to-budget ratio in favor of the clipped track alone."
+    ]
+  }
+}
