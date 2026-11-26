@@ -166,7 +166,7 @@ table,
 }
 .brand {
   display: flex;
-  align-items: center;
+  align-items: end;
   gap: 10px;
   padding: 0 8px;
 }
