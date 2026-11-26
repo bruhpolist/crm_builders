@@ -1,0 +1,11 @@
+BEGIN;
+ALTER TABLE projects DROP CONSTRAINT projects_status_check;
+ALTER TABLE projects ADD CONSTRAINT projects_status_check CHECK(status IN ('planned','active','paused','completed'));
+ALTER TABLE projects ADD COLUMN customer text NOT NULL DEFAULT '';
+ALTER TABLE projects ADD COLUMN responsible text NOT NULL DEFAULT '';
+ALTER TABLE projects ADD COLUMN description text NOT NULL DEFAULT '';
+ALTER TABLE projects ADD COLUMN budget_minor bigint CHECK(budget_minor>=0 AND budget_minor<=1000000000000);
+ALTER TABLE projects ADD COLUMN archived boolean NOT NULL DEFAULT false;
+CREATE TABLE project_files(id text PRIMARY KEY,project_id text NOT NULL REFERENCES projects ON DELETE CASCADE,name text NOT NULL,size integer NOT NULL CHECK(size>0 AND size<=5242880),created_at timestamptz NOT NULL DEFAULT now());
+INSERT INTO schema_migrations(version) VALUES ('003_projects');
+COMMIT;
