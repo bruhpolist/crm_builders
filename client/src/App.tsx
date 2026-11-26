@@ -267,7 +267,7 @@ export default function App() {
         >
           <Menu size={22} />
         </button>
-        <b>CRM Builders</b>
+        <b>CRM ExtBel</b>
         <span>Демо</span>
       </div>
       <aside
@@ -315,8 +315,8 @@ export default function App() {
             />
           </svg>
           <div>
-            <strong>CRM Builders</strong>
-            <span>Управление строительством</span>
+            <strong>CRM ExtBel</strong>
+            {/* Подпись «Управление строительством» временно скрыта. */}
           </div>
           <button
             className="icon-button mobile-close"
