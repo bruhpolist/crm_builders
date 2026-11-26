@@ -85,7 +85,7 @@ components:
 
 An achromatic ledger for a director comparing construction project profit with budget. Cool gray canvas, flat white panels and ink controls keep the working surface quiet; blue identifies actual chart data, while gray dashed lines identify plan.
 
-The shipped system prioritizes numerical comparison and document drilldown. This is a scan of the implemented dashboard and P&L, not a claim that a full concept workshop, seed, quality bar or decision comparison was completed.
+The shipped system prioritizes numerical comparison and document drilldown. This documents the implemented dashboard, P&L, cash flow and financial registers, not a claim that a full concept workshop, seed, quality bar or decision comparison was completed.
 
 **Key Characteristics:**
 - Flat bordered panels on a cool gray canvas.
@@ -156,3 +156,12 @@ Each period cell stacks actual over muted plan. Actual amounts are buttons openi
 - Don't use chart blue as a general decorative fill.
 - Don't imply live integration or verified company accounting rules from the synthetic dataset.
 - Don't remove the numerical cost-to-budget ratio in favor of the clipped track alone.
+
+
+## Financial registers · 24.11.2026
+
+Cash flow reuses the sticky financial table: actual above plan, signed outgoing payments, category and activity subtotals, opening/closing balances as values instead of drilldown buttons. Actual flow values open the underlying payments. The project view shows flow without an invented project bank balance; account-specific views omit plans that have no account allocation.
+
+Documents, payments, projects, plans and dictionaries use flat register tables with search, a sticky header and paging at 50 rows. Amounts are right-aligned with two decimal places. Forms use visible labels, native required/date validation, a shared dialog and server error feedback. Plan approval names the plan and explains that it becomes immutable.
+
+On phones, common filters open from a labeled button with the current scope, period and scenario. The button retains its full accessible text; its visual line truncates to fit. Tables scroll within their own frame. Form columns and plan lines stack at narrow widths. Minimum secondary text is 11px, raised from older 10px one-offs; the mobile header uses the same 16px outer margin as the canvas. Calculation explanations for cash flow are available in a disclosure beside the report.
