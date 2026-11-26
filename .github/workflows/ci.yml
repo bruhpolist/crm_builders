@@ -1,0 +1,29 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: crm_demo
+          POSTGRES_PASSWORD: ci-test-only
+          POSTGRES_DB: crm_builders
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd="pg_isready -U crm_demo -d crm_builders"
+          --health-interval=5s --health-timeout=5s --health-retries=10
+    env:
+      DATABASE_URL: postgresql://crm_demo:ci-test-only@127.0.0.1:5432/crm_builders
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm run test:finance
+      - run: npm run test:production
