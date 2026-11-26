@@ -390,7 +390,7 @@ export function FinancePage(props: {
         <Dictionaries base={props.base} />
       )}
       <footer className="page-footer">
-        <span>CRM Builders · локальная демоверсия</span>
+        <span>CRM Builders · демонстрационная версия</span>
         <span>Синтетические данные · внешние системы не подключены</span>
       </footer>
     </>
@@ -865,7 +865,7 @@ function PaymentForm({
       >
         <p className="muted">
           Платёж меняет ДДС. Доход или расход в ОПиУ создаётся отдельным
-          документом факта. Сохраняется в локальную демобазу.
+          документом факта. Сохраняется в демонстрационную базу.
         </p>
         <Field label="Вид операции">
           <Select

@@ -13,7 +13,8 @@
     "smoke": "node scripts/smoke.mjs",
     "test:finance": "node scripts/finance-smoke.mjs",
     "db:seed:history": "node --import tsx scripts/seed-history.ts",
-    "test:production": "node scripts/production-smoke.mjs"
+    "test:production": "node scripts/production-smoke.mjs",
+    "db:prepare:demo": "npm run db:migrate && npm run db:seed"
   },
   "dependencies": {
     "@fastify/static": "^10.1.12",

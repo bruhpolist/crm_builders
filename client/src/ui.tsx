@@ -377,7 +377,7 @@ export function State({
     <div className="data-state" role={error ? "alert" : "status"}>
       <RefreshCw size={24} />
       <h2>{loading ? "Загружаем данные" : "Не удалось загрузить данные"}</h2>
-      <p>{loading ? "Получаем записи из локальной базы." : error?.message}</p>
+      <p>{loading ? "Получаем записи из базы данных." : error?.message}</p>
       {retry && <Button onClick={retry}>Повторить загрузку</Button>}
     </div>
   );

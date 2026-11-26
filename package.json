@@ -26,7 +26,8 @@
     "node": ">=22.12"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.1",
+    "railway": "^3.18.0"
   },
   "overrides": {
     "exceljs": {

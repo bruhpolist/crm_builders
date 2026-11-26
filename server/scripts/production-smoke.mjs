@@ -34,10 +34,7 @@ try {
   await admin.connect();
   await admin.query(`CREATE DATABASE "${db}"`);
   created = true;
-  await exec(process.execPath, ["--import", "tsx", "scripts/migrate.ts"], {
-    env,
-  });
-  await exec(process.execPath, ["--import", "tsx", "scripts/seed.ts"], { env });
+  await exec("npm", ["run", "db:prepare:demo"], { env });
   server = spawn(process.execPath, ["--import", "tsx", "src/server.ts"], {
     env,
     stdio: ["ignore", "pipe", "pipe"],
@@ -84,6 +81,7 @@ try {
     await fetch(root + "/api/bootstrap", { headers: { cookie } })
   ).json();
   assert.equal(bootstrap.organizations.length, 1);
+  assert.equal(bootstrap.projects.length, 4);
   assert.equal(bootstrap.assistantEnabled, false);
   assert.equal(
     (await fetch(root + "/api/not-a-route", { headers: { cookie } })).status,
