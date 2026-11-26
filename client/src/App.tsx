@@ -210,7 +210,7 @@ export default function App() {
     );
     const a = document.createElement("a");
     a.href = url;
-    a.download = "crm-builders-pnl-demo.csv";
+    a.download = "crm-extbel-pnl-demo.csv";
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -759,7 +759,7 @@ export default function App() {
                 </>
               )}
               <footer className="page-footer">
-                <span>CRM Builders · демонстрационная версия</span>
+                <span>CRM ExtBel · демонстрационная версия</span>
                 <span>Синтетический набор · внешние системы не подключены</span>
               </footer>
             </>

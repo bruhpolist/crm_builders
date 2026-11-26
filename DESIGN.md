@@ -1,5 +1,5 @@
 ---
-name: CRM Builders
+name: CRM ExtBel
 description: A flat financial ledger for construction project decisions.
 colors:
   ground: "#f2f4f7"
@@ -77,7 +77,7 @@ components:
     padding: "20px"
 ---
 
-# Design System: CRM Builders
+# Design System: CRM ExtBel
 
 ## Overview
 

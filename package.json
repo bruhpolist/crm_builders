@@ -20,7 +20,10 @@
     "test:finance": "npm run test:finance --workspace server",
     "down": "docker compose down",
     "db:seed:history": "docker compose run --rm --no-deps server npm run db:seed:history --workspace server",
-    "test:production": "npm run test:production --workspace server"
+    "test:production": "npm run test:production --workspace server",
+    "deploy": "node scripts/deploy-railway.mjs",
+    "deploy:check": "node scripts/deploy-railway.mjs --dry-run",
+    "test:deploy": "node --test scripts/deploy-railway.test.mjs"
   },
   "engines": {
     "node": ">=22.12"

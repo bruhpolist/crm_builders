@@ -1,4 +1,4 @@
-# CRM Builders
+# CRM ExtBel
 
 Локальная первая версия CRM для строителей. Проект: `/Users/macbookm4/работа/crm_builders`.
 
@@ -163,3 +163,5 @@ npm run test:finance
 ## Облачная демоверсия
 
 Деплой Railway: [инструкция и переменные](docs/DEPLOYMENT.md). Один Docker-образ обслуживает React и API, отдельный PostgreSQL хранит данные, volume — вложения. Cloud использует новую моковую базу; локальные пользовательские записи/файлы не копируются. ИИ в первом деплое отключён.
+
+Пошаговое описание публикации: [DEPLOYMENT_STEP_BY_STEP.md](docs/DEPLOYMENT_STEP_BY_STEP.md). Ручной деплой актуального GitHub main: `npm run deploy`; проверка без деплоя: `npm run deploy:check`.

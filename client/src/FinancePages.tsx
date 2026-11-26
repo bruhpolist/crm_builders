@@ -390,7 +390,7 @@ export function FinancePage(props: {
         <Dictionaries base={props.base} />
       )}
       <footer className="page-footer">
-        <span>CRM Builders · демонстрационная версия</span>
+        <span>CRM ExtBel · демонстрационная версия</span>
         <span>Синтетические данные · внешние системы не подключены</span>
       </footer>
     </>

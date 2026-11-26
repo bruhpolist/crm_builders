@@ -94,7 +94,7 @@ export function AuthGate({ children }: { children: ReactNode }) {
           }
         }}
       >
-        <h1>CRM Builders</h1>
+        <h1>CRM ExtBel</h1>
         <p>Войдите в рабочее пространство</p>
         <label>
           Логин
